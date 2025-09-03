@@ -1,0 +1,14 @@
+curl ^"https://s1.egybestvid.com/hls2/03/00000/72khrgrymcyv_n/master.m3u8?t=l1nu_HVCs75VgoxlmEpQ24IKJoM5zEVDrvfUHdWvz3Y^&s=1756937580^&e=43200^&v=3132970^&i=0.3^&sp=0^" ^
+  -H ^"Accept: */*^" ^
+  -H ^"Accept-Language: fr-FR,fr;q=0.7^" ^
+  -H ^"Connection: keep-alive^" ^
+  -H ^"Origin: https://egybestvid.com^" ^
+  -H ^"Referer: https://egybestvid.com/^" ^
+  -H ^"Sec-Fetch-Dest: empty^" ^
+  -H ^"Sec-Fetch-Mode: cors^" ^
+  -H ^"Sec-Fetch-Site: same-site^" ^
+  -H ^"Sec-GPC: 1^" ^
+  -H ^"User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36^" ^
+  -H ^"sec-ch-ua: ^\^"Not;A=Brand^\^";v=^\^"99^\^", ^\^"Brave^\^";v=^\^"139^\^", ^\^"Chromium^\^";v=^\^"139^\^"^" ^
+  -H ^"sec-ch-ua-mobile: ?0^" ^
+  -H ^"sec-ch-ua-platform: ^\^"Windows^\^"^"

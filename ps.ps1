@@ -1,0 +1,11 @@
+ffmpeg -headers "Accept: */*" `
+-headers "Accept-Language: en-US,en;q=0.9,ar;q=0.8" `
+-headers "Connection: keep-alive" `
+-headers "Origin: https://egybestvid.com/" `
+-headers "Referer: https://egybestvid.com/" `
+-headers "User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" `
+-headers "sec-ch-ua: ""Not;A=Brand"";v=""99"", ""Google Chrome"";v=""139"", ""Chromium"";v=""139""" `
+-headers "sec-ch-ua-mobile: ?0" `
+-headers "sec-ch-ua-platform: ""Windows""" `
+-i "https://s1.egybestvid.com/hls2/03/00000/yt60btrqllux_n/index-v1-a1.m3u8?t=PXvDm0F4ELo9AWE79pjwmD8NHg2gKEYL8aPRdIz3T3A&s=1756514087&e=43200&v=2755350&i=0.3&sp=0" `
+-c copy output.mp4
